@@ -13,6 +13,6 @@ yarn-error.log*
 
 # Editor / IDE
 .idea/
-.vscode/
 *.swp
 *.swo
+config.bat
